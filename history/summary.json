@@ -413,11 +413,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/sabnzbd.danteb.com.ico",
     "slug": "sa-bnzbd",
     "status": "down",
-    "uptime": "98.46%",
-    "uptimeDay": "99.96%",
-    "uptimeWeek": "99.99%",
-    "uptimeMonth": "100.00%",
-    "uptimeYear": "98.46%",
+    "uptime": "98.44%",
+    "uptimeDay": "93.84%",
+    "uptimeWeek": "99.12%",
+    "uptimeMonth": "99.80%",
+    "uptimeYear": "98.44%",
     "time": 468,
     "timeDay": 173,
     "timeWeek": 477,
@@ -436,7 +436,7 @@
       "2026-11-10": 672,
       "2026-11-13": 93,
       "2026-11-14": 70,
-      "2026-12-15": 1
+      "2026-12-15": 89
     }
   },
   {
